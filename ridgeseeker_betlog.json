@@ -61106,11 +61106,13 @@
       "close_point": null,
       "close_ts": "2026-12-06T22:18:11.683787+00:00",
       "close_obs": 8,
-      "clv": null,
-      "clv_fair": null,
+      "clv": 1.6,
+      "clv_fair": -3.73,
       "date": "2026-12-04",
-      "result": null,
-      "units_pl": null
+      "result": "loss",
+      "units_pl": -0.0,
+      "clv_fair_mult": -4.03,
+      "clv_measured": true
     },
     {
       "away": "Buffalo Sabres",
@@ -62274,11 +62276,13 @@
       "close_point": null,
       "close_ts": "2026-12-06T22:18:11.797929+00:00",
       "close_obs": 0,
-      "clv": null,
-      "clv_fair": null,
+      "clv": 0.0,
+      "clv_fair": -21.57,
       "date": "2026-12-06",
-      "result": null,
-      "units_pl": null
+      "result": "loss",
+      "units_pl": -0.0,
+      "clv_fair_mult": -8.56,
+      "clv_measured": false
     },
     {
       "away": "Navy Midshipmen",
