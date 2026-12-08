@@ -56478,8 +56478,8 @@
       "close_point": null,
       "close_ts": "2026-12-07T02:45:02.865387+00:00",
       "close_obs": 22,
-      "clv": null,
-      "clv_fair": null,
+      "clv": -2.82,
+      "clv_fair": -10.61,
       "hours_to_game": 159.18,
       "kalshi_ticker": null,
       "kalshi_bid": null,
@@ -56509,8 +56509,10 @@
       "park_rf_approx": null,
       "probable_changed": null,
       "date": "2026-12-01",
-      "result": null,
-      "units_pl": null
+      "result": "loss",
+      "units_pl": -1.0,
+      "clv_fair_mult": -6.39,
+      "clv_measured": true
     },
     {
       "away": "Pittsburgh Panthers",
@@ -56784,11 +56786,13 @@
       "close_point": null,
       "close_ts": "2026-12-07T02:45:02.865406+00:00",
       "close_obs": 22,
-      "clv": null,
-      "clv_fair": null,
+      "clv": -2.82,
+      "clv_fair": -10.61,
       "date": "2026-12-01",
-      "result": null,
-      "units_pl": null
+      "result": "loss",
+      "units_pl": -0.0,
+      "clv_fair_mult": -6.39,
+      "clv_measured": true
     },
     {
       "away": "Toronto Raptors",
