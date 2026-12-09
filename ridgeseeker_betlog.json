@@ -57869,8 +57869,9 @@
       "clv": null,
       "clv_fair": null,
       "date": "2026-12-02",
-      "result": null,
-      "units_pl": null
+      "result": "void",
+      "units_pl": 0.0,
+      "void_reason": "no matchable final within 72h of scheduled start (postponed, cancelled, or rescheduled)"
     },
     {
       "away": "Harvard Crimson",
@@ -60487,8 +60488,9 @@
       "park_rf_approx": null,
       "probable_changed": null,
       "date": "2026-12-04",
-      "result": null,
-      "units_pl": null
+      "result": "void",
+      "units_pl": 0.0,
+      "void_reason": "no matchable final within 72h of scheduled start (postponed, cancelled, or rescheduled)"
     },
     {
       "away": "Philadelphia 76ers",
@@ -60685,8 +60687,9 @@
       "clv": null,
       "clv_fair": null,
       "date": "2026-12-04",
-      "result": null,
-      "units_pl": null
+      "result": "void",
+      "units_pl": 0.0,
+      "void_reason": "no matchable final within 72h of scheduled start (postponed, cancelled, or rescheduled)"
     },
     {
       "away": "Rider Broncs",
