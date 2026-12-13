@@ -1,5 +1,4 @@
 ts,mode,model_version,odds_games,an_games,unmatched,bov_absent,ctx_misses,plays_logged,closes,graded
-2026-08-09T03:20:57.306139+00:00,close,2026-07-21.v14-suppressfix1,141,22,2,82,,0,1,0
 2026-08-09T15:37:29.388918+00:00,full,2026-07-21.v14-suppressfix1,141,22,2,80,0,1,1,0
 2026-08-09T21:57:31.269375+00:00,full,2026-07-21.v14-suppressfix1,140,22,2,80,0,0,3,8
 2026-08-09T23:04:39.377438+00:00,close,2026-07-21.v14-suppressfix1,139,22,2,82,,0,4,2
@@ -499,3 +498,4 @@ ts,mode,model_version,odds_games,an_games,unmatched,bov_absent,ctx_misses,plays_
 2026-12-12T11:58:43.912375+00:00,close,2026-07-21.v14-suppressfix1,0,146,0,0,,0,0,0
 2026-12-12T16:05:59.650039+00:00,close,2026-07-21.v14-suppressfix1,0,151,0,0,,0,0,0
 2026-12-13T05:53:14.218325+00:00,full,2026-07-21.v14-suppressfix1,0,158,0,0,0,0,0,0
+2026-12-13T09:13:13.883264+00:00,full,2026-07-21.v14-suppressfix1,0,82,0,0,0,0,0,0
