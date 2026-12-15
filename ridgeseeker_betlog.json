@@ -62336,8 +62336,9 @@
       "clv": null,
       "clv_fair": null,
       "date": "2026-12-06",
-      "result": null,
-      "units_pl": null
+      "result": "void",
+      "units_pl": 0.0,
+      "void_reason": "no matchable final within 72h of scheduled start (postponed, cancelled, or rescheduled)"
     }
   ]
 }
